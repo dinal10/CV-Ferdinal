@@ -1,0 +1,17 @@
+<svg width="640" height="720" viewBox="0 0 640 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="720" rx="40" fill="#F7EBDD"/>
+  <rect x="36" y="36" width="568" height="648" rx="28" fill="url(#paint0_linear)"/>
+  <circle cx="320" cy="250" r="126" fill="#E8C4AE"/>
+  <path d="M217 538C217 462.337 278.337 401 354 401H286C361.663 401 423 462.337 423 538V554H217V538Z" fill="#C46A40"/>
+  <path d="M259 208C259 156.085 301.085 114 353 114H357C408.915 114 451 156.085 451 208V237C451 290.572 407.572 334 354 334H350C299.19 334 258 292.81 258 242V208H259Z" fill="#B96139"/>
+  <path d="M211 584C211 520.487 262.487 469 326 469H314C377.513 469 429 520.487 429 584V630H211V584Z" fill="#7F2F15"/>
+  <path d="M257 217C257 177.788 288.788 146 328 146H382C421.212 146 453 177.788 453 217V225H257V217Z" fill="#7F2F15"/>
+  <rect x="92" y="82" width="164" height="38" rx="19" fill="#FFF6ED" fill-opacity="0.82"/>
+  <text x="114" y="108" fill="#A24C29" font-family="Arial, sans-serif" font-size="22" font-weight="700">FERDINAL</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="88" y1="96" x2="548" y2="658" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8EF"/>
+      <stop offset="1" stop-color="#EFD8C7"/>
+    </linearGradient>
+  </defs>
+</svg>
